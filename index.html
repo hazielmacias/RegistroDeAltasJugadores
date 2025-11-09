@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altas - Teotihuacán</title>
+    <link rel="stylesheet" href="altas.css">
+</head>
+<body>
+    <div class="registro-container">
+        <!-- Header -->
+        <header class="registro-header">
+            <img src="https://cdn.shopify.com/s/files/1/0763/5392/9451/files/03_TEOTIHUACAN_-_Fuerzas_Basicas.png?v=1749841591" alt="Teotihuacán Logo" class="registro-logo">
+            <div class="header-badge-top altas-badge-top">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="8.5" cy="7" r="4"></circle>
+                    <line x1="20" y1="8" x2="20" y2="14"></line>
+                    <line x1="23" y1="11" x2="17" y2="11"></line>
+                </svg>
+                <span>Registro de Altas</span>
+            </div>
+            <h1>Sistema de registro</h1>
+            <p class="registro-subtitle">Formulario de registro de jugadores</p>
+        </header>
+
+        <!-- Main Card -->
+        <div class="registro-card">
+            <form id="altasForm" class="registro-form">
+                
+                <!-- Sección: Información Personal -->
+                <div class="form-section">
+                    <div class="section-title">Información Personal</div>
+                    
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="apellidoPaterno">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                                Apellido Paterno
+                            </label>
+                            <input type="text" id="apellidoPaterno" required class="form-input" placeholder="Apellido paterno">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="apellidoMaterno">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                                Apellido Materno
+                            </label>
+                            <input type="text" id="apellidoMaterno" required class="form-input" placeholder="Apellido materno">
+                        </div>
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label for="nombres">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            Nombre(s)
+                        </label>
+                        <input type="text" id="nombres" required class="form-input" placeholder="Nombre completo">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="lugarNacimiento">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Lugar de Nacimiento
+                            </label>
+                            <input type="text" id="lugarNacimiento" required class="form-input" placeholder="Ciudad, Estado">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="telefono">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                Teléfono
+                            </label>
+                            <input type="tel" id="telefono" required class="form-input" placeholder="10 dígitos" maxlength="10" pattern="[0-9]{10}">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="fechaNacimiento">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                Fecha de Nacimiento
+                            </label>
+                            <input type="date" id="fechaNacimiento" required class="form-input">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="edad">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                Edad (Años)
+                            </label>
+                            <input type="text" id="edad" readonly class="form-input calculated-field" placeholder="Se calcula automáticamente">
+                            <small class="field-hint">Se calcula automáticamente</small>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="meses">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            Edad (Meses)
+                        </label>
+                        <input type="text" id="meses" readonly class="form-input calculated-field" placeholder="Se calcula automáticamente">
+                        <small class="field-hint">Se calcula automáticamente</small>
+                    </div>
+                </div>
+
+                <!-- Sección: Información Deportiva -->
+                <div class="form-section">
+                    <div class="section-title">Información Deportiva</div>
+                    
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="categoria">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 6 L8 20 C8 20.5 8.5 21 9 21 H15 C15.5 21 16 20.5 16 20 V6"/>
+                                    <path d="M8 6 L5 8 L4 11 L6 12 L8 10"/>
+                                    <path d="M16 6 L19 8 L20 11 L18 12 L16 10"/>
+                                    <path d="M8 6 L9 4 L12 6 L15 4 L16 6"/>
+                                </svg>
+                                Categoría
+                            </label>
+                            <select id="categoria" required class="form-select">
+                                <option value="">Selecciona categoría</option>
+                                <option value="Alebrijes TDP">Alebrijes TDP</option>
+                                <option value="Soles TDP">Soles TDP</option>
+                                <option value="Sub-18">Sub-18</option>
+                                <option value="Sub-16">Sub-16</option>
+                                <option value="Sub-14">Sub-14</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="posicion">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M12 2v20M2 12h20"></path>
+                                </svg>
+                                Posición de Juego
+                            </label>
+                            <input type="text" id="posicion" required class="form-input" placeholder="Ej: Delantero, Medio, Defensa">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección: Información Administrativa -->
+                <div class="form-section">
+                    <div class="section-title">Información Administrativa</div>
+                    
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="fechaRegistro">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                Fecha de Registro
+                            </label>
+                            <input type="date" id="fechaRegistro" required class="form-input">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="diasClub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                Días en el Club
+                            </label>
+                            <input type="text" id="diasClub" readonly class="form-input calculated-field" placeholder="Se calcula automáticamente">
+                            <small class="field-hint">Se calcula desde la fecha de registro</small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="fechaPago">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                Fecha de Pago Mensual
+                            </label>
+                            <select id="fechaPago" required class="form-select">
+                                <option value="">Selecciona día de pago</option>
+                                <option value="1">Día 1 de cada mes</option>
+                                <option value="15">Día 15 de cada mes</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="montoMensualidad">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                                Monto Mensualidad
+                            </label>
+                            <input type="number" id="montoMensualidad" required class="form-input" placeholder="$0.00" step="0.01" min="0">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón de Envío -->
+                <div class="button-group-minimal">
+                    <button type="submit" class="btn-minimal btn-primary" id="btnRegistrar">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                            <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                            <polyline points="7 3 7 8 15 8"></polyline>
+                        </svg>
+                        <span>Registrar Alta</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Pantalla de carga con logo -->
+        <div id="loadingScreen" class="loading-screen">
+            <div class="loading-content">
+                <img src="https://cdn.shopify.com/s/files/1/0763/5392/9451/files/03_TEOTIHUACAN_-_Fuerzas_Basicas.png?v=1749841591" alt="Teotihuacán Logo" class="loading-logo">
+                <div class="loading-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <p class="loading-text">Registrando información...</p>
+            </div>
+        </div>
+
+        <footer class="registro-footer">
+            <p>Teotihuacán Fuerzas Básicas © 2025</p>
+        </footer>
+    </div>
+
+    <!-- Firebase Module -->
+    <script type="module" src="altas.js"></script>
+</body>
+</html>
